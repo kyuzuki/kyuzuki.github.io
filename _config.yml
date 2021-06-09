@@ -95,8 +95,8 @@ masthead_title           : # overrides the website title displayed in the masthe
 author:
   name             : "Keilyn Yuzuki"
   avatar           : "/assets/images/keilynyuzuki.jpg"
-  bio              : "UC Berkeley Data Science & Cognitive Science '21"
-  location         : "Berkeley, CA"
+  bio              : "Data Analyst at ZipRecruiter | Recent Cal Grad"
+  location         : "Rancho Palos Verdes, CA"
   email            : "keilyn.yuzuki@berkeley.edu"
   links:
     - label: "GitHub"
