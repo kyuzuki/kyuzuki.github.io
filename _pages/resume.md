@@ -8,7 +8,7 @@ author_profile: true
 
 ## Professional Experience
 ### [ZipRecruiter](https://www.ziprecruiter.com/)
-**Data Analytics Intern** | May 2020 - December 2020
+**Data Analyst** | June 2021 - Present
 
 ### [Zymergen, Inc.](https://www.zymergen.com/)
 **Data Analytics Intern** | May 2020 - December 2020
