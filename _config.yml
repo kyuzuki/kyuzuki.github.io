@@ -95,7 +95,7 @@ masthead_title           : # overrides the website title displayed in the masthe
 author:
   name             : "Keilyn Yuzuki"
   avatar           : "/assets/images/keilynyuzuki.jpg"
-  bio              : "Data Analyst at ZipRecruiter | Recent Cal Grad"
+  bio              : "Data Analyst at ZipRecruiter"
   location         : "Rancho Palos Verdes, CA"
   email            : "keilyn.yuzuki@berkeley.edu"
   links:
