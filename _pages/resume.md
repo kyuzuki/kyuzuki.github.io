@@ -7,7 +7,7 @@ author_profile: true
 <a href="https://kyuzuki.github.io/assets/Keilyn_Yuzuki_Resume.pdf" target="_blank">Click here for PDF Version</a>
 
 ## Professional Experience
-### [ZipRecruiter](https://www.ziprecruiter.com/)
+### [ZipRecruiter, Inc.](https://www.ziprecruiter.com/)
 **Data Analyst** | June 2021 - Present
 
 ### [Zymergen, Inc.](https://www.zymergen.com/)

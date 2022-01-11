@@ -105,9 +105,6 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/keilyn-yuzuki/"
-    - label: "Resume"
-      icon: "far fa-fw fa-file"
-      url: "https://kyuzuki.github.io/assets/Keilyn_Yuzuki_Resume.pdf"
 
 
 # Site Footer
