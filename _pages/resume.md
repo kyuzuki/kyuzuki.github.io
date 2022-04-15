@@ -38,6 +38,6 @@ Researched the impact of adaptive equity-oriented pedagogies on student achievem
 
 ## Other Work
 ### [UC Berkeley Intercollegiate Athletics](https://calbears.com/)
-**Student Worker** | November 2017 - Present
+**Student Worker** | November 2017 - May 2021
 
 Since my Freshman year at UC Berkeley, I've worked with the athletic department to prepare our facilities for home sporting events, including basketball, volleyball, and gymnastics. I've done many things from setting up basketball hoops, hooking up AV equipment, keeping time during a gymnastics meet, and raising nets at football games. As a seasoned student worker, I have also been responsible for training new workers and designing and creating a student training manual.
